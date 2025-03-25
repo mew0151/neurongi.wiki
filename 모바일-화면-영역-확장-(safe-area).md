@@ -15,6 +15,7 @@ viewportFit: "cover"
 `"theme_color": "transparent"`
 
 - **global.scss**
+
 body {
     width: 100%;
     height: 100vh;
