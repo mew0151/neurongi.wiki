@@ -23,6 +23,8 @@ body {
 [layout.tsx에 Viewport 적용](https://nextjs.org/docs/app/api-reference/functions/generate-viewport)
 
 
+
+
 ![image](https://github.com/user-attachments/assets/29217382-942a-471c-8e8c-c8a28f313808)
 ![image](https://github.com/user-attachments/assets/c4e693de-894e-4911-9e5f-afd3de297755)
 현타온다.. 그래두 좋다 ^ㅅ^ㅋ
