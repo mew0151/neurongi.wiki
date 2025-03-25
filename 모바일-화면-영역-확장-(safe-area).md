@@ -1,4 +1,4 @@
-- **화면 확장 meta tag 추가 **
+- **화면 확장 meta tag 추가**
 viewportFit: "cover"
 
 - **iOS safe area 투명하게**
