@@ -1,11 +1,14 @@
 - **화면 확장 meta tag 추가**
+
 viewportFit: "cover"
 
 - **iOS safe area 투명하게**
+
 `<meta name="mobile-web-app-capable" content="yes" />`
 `<meta name="apple-mobile-web-app-status-bar-style"content="black-translucent"/>`
 
 - **AOS safe area 투명하게**
+
 /manifest.json
 `"theme_color": "transparent"`
 
