@@ -22,7 +22,7 @@ body {
 
 [layout.tsx에 Viewport 적용](https://nextjs.org/docs/app/api-reference/functions/generate-viewport)
 
-
+-
 
 
 ![image](https://github.com/user-attachments/assets/29217382-942a-471c-8e8c-c8a28f313808)
