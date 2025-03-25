@@ -17,6 +17,7 @@ body {
 
 **참고**
 [PWA 웹 앱 개발 시 상단 상태바 영역까지 작업 영역에 포함하기](https://velog.io/@rabyeoljji/PWA-%EC%9B%B9-%EC%95%B1-%EA%B0%9C%EB%B0%9C-%EC%8B%9C-%EC%83%81%EB%8B%A8-%EC%83%81%ED%83%9C%EB%B0%94-%EC%98%81%EC%97%AD%EA%B9%8C%EC%A7%80-%EC%9E%91%EC%97%85-%EC%98%81%EC%97%AD%EC%97%90-%ED%8F%AC%ED%95%A8%ED%95%98%EA%B8%B0)
+
 [layout.tsx에 Viewport 적용](https://nextjs.org/docs/app/api-reference/functions/generate-viewport)
 
 
